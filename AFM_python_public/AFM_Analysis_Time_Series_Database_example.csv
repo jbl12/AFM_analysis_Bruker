@@ -1,0 +1,2 @@
+scan_id,sample_id,scan_time_days,scan_size_nm,rms_roughness_nm,dom_freq_1_nm,sigma_k_1_nm,wavelength_nm,sigma_wavelength_nm
+p4VP_humid_8days_10um,p4VP_2keV_65deg_10min,8,10000,13.489386079391217,0.0008184181328402792,3.099540532604051e-05,1221.8693108980249,46.275043314717436
