@@ -1,0 +1,2 @@
+scan_id,sample_id,scan_size_nm,rms_roughness_nm,dom_freq_1_nm,sigma_k_1_nm,wavelength_nm,sigma_wavelength_nm,ion_angle,ion_energy,ion_time
+62deg_1keV_4hr_1um_05281446,62deg_1keV_4hr,2000,0.2496379585979293,0.020494838,0.000916975,48.79277423166688,2.183073161121385,62,1000,4
